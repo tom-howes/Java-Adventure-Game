@@ -1,0 +1,33 @@
+get hair clippers
+north
+get thumb drive
+get modulo 2
+north
+get lamp
+use hair clippers
+east
+use modulo 2
+east
+west
+north
+use lamp
+west
+south
+drop hair clippers
+drop lamp
+get carrot
+north
+use carrot
+north
+use thumb drive
+east
+north
+answer bAsE CaSe
+east
+drop thumb drive
+drop carrot
+get golden ticket
+north
+north
+use golden ticket
+q
